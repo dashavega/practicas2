@@ -1,0 +1,25 @@
+.nosotros-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 30px;
+  text-align: center;
+}
+
+.texto-nosotros {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.imagen-container {
+  width: 100%;
+  margin-top: 30px;
+}
+
+.imagen-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}

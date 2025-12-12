@@ -1,0 +1,77 @@
+/* ============================
+   CONTENEDOR GENERAL
+=============================== */
+.container {
+  max-width: 850px;
+  margin: auto;
+}
+
+/* ============================
+   TÍTULO
+=============================== */
+h2 {
+  color: #0d100d;
+  font-weight: 600;
+}
+
+/* ============================
+   ITEMS DE LA LISTA
+=============================== */
+.list-group-item {
+  border: none;
+  border-left: 5px solid #0e0e0e;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 15px 18px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  transition: 0.25s ease;
+}
+
+.list-group-item:hover {
+  background: #f1f8f4; /* Verde muy suave */
+  transform: translateY(-2px);
+}
+
+/* Títulos dentro de cada compra */
+.list-group-item h5 {
+  color: #191b19;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* ============================
+   BOTÓN "Ver Ticket"
+=============================== */
+.btn-primary {
+  background: #0a2fea;
+  border: none;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 6px 12px;
+  transition: 0.25s ease;
+}
+
+.btn-primary:hover {
+  background: #153bfc;
+  transform: scale(1.03);
+}
+
+/* ============================
+   ALERTAS
+=============================== */
+.alert-danger {
+  border-left: 5px solid #c62828;
+  font-weight: 500;
+}
+
+/* ============================
+   ESTADOS: SIN COMPRAS O CARGANDO
+=============================== */
+p {
+  color: #444;
+}
+
+div[ngIf="cargando"] {
+  color: #141514;
+  font-weight: 500;
+}

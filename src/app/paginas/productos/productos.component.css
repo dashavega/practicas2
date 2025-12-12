@@ -1,0 +1,101 @@
+/* =============================
+   TITULO
+============================== */
+h2 {
+  font-weight: 700;
+  color: #2e7d32;
+  letter-spacing: 1px;
+}
+
+/* =============================
+   CARD DE PRODUCTO
+============================== */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagen */
+.card-img-top {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Título y texto */
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1b5e20;
+}
+
+.card-text {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Precio */
+.card .fw-bold {
+  color: #2e7d32;
+  font-size: 18px;
+}
+
+/* =============================
+   BOTONES
+============================== */
+
+/* Botón verde */
+.btn-success {
+  background-color: #2e7d32;
+  border-color: #2e7d32;
+  font-weight: 600;
+  padding: 6px 12px;
+}
+
+.btn-success:hover {
+  background-color: #1b5e20;
+  border-color: #1b5e20;
+}
+
+/* Botón de favoritos */
+.btn-outline-danger {
+  border-color: #c62828;
+  color: #c62828;
+  font-weight: 600;
+}
+
+.btn-outline-danger:hover {
+  background-color: #c62828;
+  color: #fff;
+}
+
+/* =============================
+   SPINNER DE CARGA
+============================== */
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* =============================
+   RESPONSIVE
+============================== */
+@media (max-width: 768px) {
+  .card {
+    margin-bottom: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-title {
+    font-size: 18px;
+  }
+  .card-text {
+    font-size: 13px;
+  }
+}

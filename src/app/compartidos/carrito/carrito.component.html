@@ -1,0 +1,58 @@
+<div class="carrito-wrapper">
+
+  <div class="carrito-box">
+
+    <h2 class="titulo">MI CARRITO</h2>
+
+    <div *ngIf="carrito.length === 0" class="vacio">
+      Tu carrito está vacío.
+    </div>
+
+    <!-- LISTA DE PRODUCTOS -->
+    <div *ngFor="let item of carrito" class="carrito-item">
+
+      <!-- IMAGEN -->
+      <img
+        [src]="'http://localhost/api_proyecto/public/uploads/' + item.imagen"
+
+        alt=""
+        class="item-img"
+      />
+
+      <!-- INFO DEL PRODUCTO -->
+      <div class="item-info">
+        <p class="item-nombre">{{ item.nombre }}</p>
+        <p class="item-desc">{{ item.descripcion }}</p>
+        <p class="item-precio">$ {{ item.precio_unitario }}</p>
+
+        <!-- CONTROLES DE CANTIDAD -->
+        <div class="item-controles">
+
+          <button class="qty-btn" (click)="restar(item)">−</button>
+
+          <span class="cantidad">{{ item.cantidad }}</span>
+
+          <button class="qty-btn" (click)="sumar(item)">+</button>
+
+          <button class="delete-btn" (click)="eliminar(item.id_detalle_carrito)">✕</button>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="line"></div>
+
+    <div class="fila">
+      <span>Subtotal</span>
+      <span>$ {{ total }}</span>
+    </div>
+
+    <div class="line"></div>
+
+    <button class="btn-comprar" (click)="irACompra()">INICIAR COMPRA</button>
+
+    <button class="seguir-btn" routerLink="/productos">Seguir comprando</button>
+
+  </div>
+
+</div>

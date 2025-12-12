@@ -1,0 +1,44 @@
+<h1 class="text-center my-4">OFERTAS!</h1>
+
+<div class="card-container justify-content-center">
+  <ng-container *ngIf="Productos && Productos.length">
+    <ng-container *ngFor="let producto of Productos; let i = index">
+
+      <div *ngIf="producto.disponibilidad" class="card">
+
+        <!-- Banda diagonal -->
+        <div class="banda-descuento">DESCUENTO 20%</div>
+
+        <!-- IMAGEN -->
+        <img
+          [src]="producto.imagen || imagenesLibros[i % imagenesLibros.length]"
+          alt="{{ producto.nombre }}"
+          class="product-image"
+        >
+
+        <div class="card-body">
+          <h2 class="card-title">{{ producto.nombre }}</h2>
+          <p class="card-text">{{ producto.descripcion }}</p>
+          <p class="card-price">Precio: {{ producto.precio | currency }}</p>
+
+          <div class="d-flex justify-content-center align-items-center">
+
+            <!-- BOTÓN CARRITO -->
+            <button type="button" class="btn btn-outline-primary me-2"
+                    (click)="agregar(producto)">
+              <i class="bi bi-cart-plus"></i>
+            </button>
+
+            <!-- BOTÓN FAVORITO (solo icono, sin lógica) -->
+            <button type="button" class="btn btn-outline-danger me-2">
+              <i class="bi bi-heart"></i>
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+
+    </ng-container>
+  </ng-container>
+</div>

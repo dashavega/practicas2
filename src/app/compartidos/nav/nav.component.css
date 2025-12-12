@@ -1,0 +1,59 @@
+/* Barra de navegación más oscura */
+.navbar {
+  background: linear-gradient(90deg, #1a1a1d, #2d2d34);
+  padding: 12px 20px;
+  border-bottom: 2px solid #0b50ff;
+}
+
+/* Estilos generales de enlaces */
+.nav-link {
+  color: #f1f1f1 !important;
+  font-weight: 500;
+  margin-right: 15px;
+  transition: 0.3s ease;
+}
+
+/* Hover */
+.nav-link:hover {
+  color: #e3e3e2 !important;
+  transform: translateY(-1px);
+}
+
+/* Enlace activo */
+.active {
+  color: #e7e6e2 !important;
+  font-weight: 600;
+  border-bottom: 2px solid #e9e6e0;
+}
+
+/* Nombre del usuario en el nav */
+.user-label {
+  color: #f4f2ee;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+/* Botón cerrar sesión */
+.btn-logout {
+  border: 1px solid #ff5d5d;
+  color: #ff5d5d;
+  transition: 0.3s ease;
+}
+
+.btn-logout:hover {
+  background-color: #ff5d5d;
+  color: #fff;
+}
+
+/* Modo oscuro (cuando esté activado) */
+.dark-mode .navbar {
+  background: linear-gradient(90deg, #000000, #1a1a1a);
+}
+
+.dark-mode .nav-link {
+  color: #dddddd !important;
+}
+
+.dark-mode .nav-link:hover {
+  color: #dad7d1 !important;
+}

@@ -1,0 +1,43 @@
+<div class="fav-wrapper">
+
+  <div class="fav-box">
+
+    <h2 class="titulo">MIS FAVORITOS</h2>
+
+    <div *ngIf="favoritos.length === 0" class="vacio">
+      No tienes productos en favoritos.
+    </div>
+
+    <div *ngFor="let item of favoritos" class="fav-item">
+
+      <!-- IMAGEN -->
+      <img
+        [src]="'http://localhost/api_proyecto/public/uploads/' + item.producto.imagen"
+        alt="{{ item.producto.nombre }}"
+        class="item-img"
+      />
+
+      <div class="item-info">
+        <p class="item-nombre">{{ item.producto.nombre }}</p>
+        <p class="item-desc">{{ item.producto.descripcion }}</p>
+        <p class="item-precio">$ {{ item.producto.precio }}</p>
+
+        <div class="item-controles">
+
+          <!-- eliminar -->
+          <button class="delete-btn" (click)="eliminarFavorito(item.id_favorito)">
+            ✕
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="line"></div>
+
+    <button class="seguir-btn" routerLink="/productos">Seguir comprando</button>
+
+  </div>
+
+</div>
